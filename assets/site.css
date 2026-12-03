@@ -177,3 +177,23 @@ footer .spacer { margin-right: auto; }
 .banner { border-radius: 22px; display: block; border: 1px solid var(--border); }
 h3.sub { font-size: 1.05rem; margin: 16px 0 6px; }
 p.last { margin: 0; }
+
+/* ZeroTrace sayfaları: mint/koyu vurgu (uygulamanın marka rengi #2EE6A8).
+   Ürün kartında ve uygulama sayfasının üst alanında kullanılır. */
+.theme-trace {
+  --accent: #0b7a56;
+  --accent-soft: #d9f5e9;
+  --grad-a: #062b23;
+  --grad-b: #0d4a5c;
+}
+@media (prefers-color-scheme: dark) {
+  .theme-trace {
+    --accent: #2ee6a8;
+    --accent-soft: #0e2a22;
+    --grad-a: #04150f;
+    --grad-b: #0a2b33;
+  }
+}
+/* ZeroTrace ekran görüntüleri telefon oranında (9:16) — daha uzun. */
+.shots.tall img { height: 520px; }
+@media (max-width: 560px) { .shots.tall img { height: 420px; } }

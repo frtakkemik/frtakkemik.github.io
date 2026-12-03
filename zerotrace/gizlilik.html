@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZeroTrace Gizlilik Politikası</title>
+<meta name="description" content="ZeroTrace Gizlilik Politikası ve KVKK Aydınlatma Metni">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="theme-trace">
+<header class="hero">
+<div class="wrap">
+<div class="topbar">
+<a class="brand" href="../">Fırat Akkemik</a>
+<a class="link" href="../dolandiricisavar/">DolandırıcıSavar</a>
+<a class="link" href="../dungeonruckus/">Dungeon Ruckus</a>
+<a class="link" href="../zerotrace/">ZeroTrace</a>
+<a class="lang" href="privacy.html">English</a>
+</div>
+<h1>ZeroTrace Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+</div>
+</header>
+<main>
+<div class="wrap narrow">
+<article class="prose card">
+<p><strong>Son güncelleme:</strong> 04.12.2025 · <strong>Sürüm:</strong> 3.5</p>
+
+<h2>1. Veri sorumlusu</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu:</p>
+<ul>
+<li><strong>Ad soyad:</strong> Fırat Akkemik</li>
+<li><strong>E-posta:</strong> zerotrace.destek@gmail.com</li>
+</ul>
+
+<h2>2. Özet</h2>
+<p>ZeroTrace, kişisel dijital ayak izinizi <strong>yalnızca telefonunuzda</strong> denetleyecek şekilde tasarlanmıştır:</p>
+<ul>
+<li><strong>Sunucumuz yoktur.</strong> Uygulama hiçbir veriyi bize veya üçüncü bir tarafa göndermez.</li>
+<li>Hesap açmanız gerekmez. Ad, e-posta, telefon numarası, adres <strong>istenmez</strong>.</li>
+<li>Analitik, çökme raporlama, reklam ve takip kodu <strong>yoktur</strong>.</li>
+<li>Tarama geçmişi, izleme listesi ve ayarlar cihazınızda kalır; uygulamayı kaldırdığınızda silinir.</li>
+<li>Uygulama yalnızca <strong>herkese açık</strong> profil sayfalarını, DNS (MX) kayıtlarını ve Gravatar'ı sorgular. Hiçbir siteye giriş yapmaz, çerez kullanmaz, koruma atlatmaz.</li>
+</ul>
+
+<h2>3. Cihazda saklanan veriler</h2>
+<p>Bu verilerin hiçbiri dışarı gönderilmez:</p>
+<table>
+<tr><th>Veri</th><th>Silme yolu</th></tr>
+<tr><td>Tarama geçmişi (kullanıcı adı, sonuçlar, tarih)</td><td>Ayarlar → Geçmişi temizle</td></tr>
+<tr><td>İzleme listesi</td><td>İzleme listesi → Tümünü sil</td></tr>
+<tr><td>Kullanıcı adı alarmları</td><td>Kullanıcı adı alarmı → uyarıyı sil</td></tr>
+<tr><td>Özel platform kuralları</td><td>Ayarlar → Kendi kurallarım</td></tr>
+<tr><td>Temizlik planı işaretlemeleri</td><td>Ayarlar → Tüm verileri sil</td></tr>
+<tr><td>"Bu hesap benim değil" işaretleri</td><td>Ayarlar → Tüm verileri sil</td></tr>
+<tr><td>Tercihler (dil, tema, paralel istek, zaman aşımı)</td><td>Ayarlar → Tercihleri sıfırla</td></tr>
+</table>
+<p>Uygulamayı kaldırmak cihazdaki bütün verileri siler. Yedekleme açıksa işletim sisteminiz uygulama verisini kendi bulut yedeğinize dâhil edebilir; bu tamamen sizin cihaz ayarınıza bağlıdır ve bize ulaşmaz.</p>
+
+<h2>4. Hangi dış istekler yapılır</h2>
+<p>Uygulama çalışmak için <strong>doğrudan cihazınızdan</strong> aşağıdaki herkese açık servislere istek atar. Araya giren bir sunucumuz yoktur.</p>
+
+<h3>4.1 Hedef platformlar (kullanıcı adı taraması)</h3>
+<p>Uygulamada listelenen 69 platformun <strong>herkese açık profil sayfaları</strong> çağrılır (ör. <code>https://github.com/kullaniciadi</code>).</p>
+<ul>
+<li>Yalnızca <code>GET</code> isteği; giriş yok, çerez yok, kimlik bilgisi yok.</li>
+<li>Gönderilen: kullanıcı adı (adres satırında), rastgele bir tarayıcı User-Agent bilgisi ve dil tercihi.</li>
+<li>Bu platformlar kendi gizlilik politikalarına tabidir ve isteği kendi günlüklerinde görebilirler. IP adresiniz o platform tarafından görülür — tıpkı profil sayfasını tarayıcınızda açtığınızda olduğu gibi.</li>
+</ul>
+
+<h3>4.2 DNS-over-HTTPS (e-posta denetimi)</h3>
+<p>E-posta alan adının MX kayıtlarını çözmek için <code>cloudflare-dns.com</code> veya <code>dns.google</code> kullanılır. Gönderilen tek bilgi <strong>alan adıdır</strong> (ör. <code>example.com</code>). E-posta adresinin tamamı gönderilmez.</p>
+
+<h3>4.3 Gravatar</h3>
+<p>Bir e-posta için Gravatar profili olup olmadığını anlamak için <code>gravatar.com/avatar/&lt;md5&gt;</code> adresi <code>d=404</code> parametresiyle çağrılır. Gönderilen: e-posta adresinin <strong>MD5 özeti</strong> (adresin kendisi değil).</p>
+
+<h3>4.4 Parola sızıntı kontrolü (isteğe bağlı)</h3>
+<p>Yalnızca siz <strong>"Kontrol et"</strong> düğmesine bastığınızda çalışır.</p>
+<ul>
+<li>Parolanız cihazdan <strong>hiçbir zaman çıkmaz</strong>.</li>
+<li>Cihazda SHA-1 özeti hesaplanır; yalnızca <strong>ilk 5 hex karakteri</strong> <code>api.pwnedpasswords.com/range/&lt;5 karakter&gt;</code> adresine gönderilir (k-anonymity).</li>
+<li>Sunucu yaklaşık 800 anonim sonek döndürür; eşleştirme cihazda yapılır. Sunucu hangi parolayı sorguladığınızı bilemez.</li>
+</ul>
+
+<h3>4.5 Fotoğraf (EXIF) kontrolü</h3>
+<p>Seçtiğiniz fotoğraf <strong>cihazdan çıkmaz</strong>. Fotoğrafın içindeki gizli veriler (kamera, tarih, konum) cihazda okunur; temizleme işlemi de cihazda yapılır ve görüntü yeniden sıkıştırılmaz.</p>
+
+<h3>4.6 Uygulama mağazası</h3>
+<p>Satın alma ve geri yükleme Apple App Store veya Google Play üzerinden yürür. Ödeme bilgileri bize hiçbir zaman ulaşmaz; mağaza yalnızca "satın alma doğrulandı" bilgisini uygulamaya iletir.</p>
+
+<h3>4.7 Tarayıcı kısayolları</h3>
+<p>Arama şablonları ve "profili aç" düğmeleri hazır bir adresi <strong>varsayılan tarayıcınızda</strong> açar. Arama tarayıcınız tarafından yapılır — uygulama o aramayı yapmaz ve sonucunu görmez.</p>
+
+<h2>5. Toplamadığımız veriler</h2>
+<ul>
+<li>Ad, e-posta, telefon numarası, adres (hesap yok)</li>
+<li>Cihaz kimliği, reklam kimliği, IP adresi günlüğü</li>
+<li>Konum</li>
+<li>Kullanım analitiği, çökme raporu, olay takibi</li>
+<li>Kişi listesi, mesajlar, arama geçmişi</li>
+</ul>
+
+<h2>6. İzinler</h2>
+<table>
+<tr><th>Platform</th><th>İzin</th><th>Neden</th></tr>
+<tr><td>Android</td><td><code>INTERNET</code></td><td>Tarama istekleri</td></tr>
+<tr><td>Android 13+</td><td>Bildirim</td><td>Kullanıcı adı alarmı (isteğe bağlı; reddedilebilir)</td></tr>
+<tr><td>iOS</td><td>Fotoğraf kitaplığı</td><td>Yalnızca fotoğraf konum kontrolü kullanıldığında; seçtiğiniz tek fotoğraf okunur</td></tr>
+</table>
+<p>Kamera, mikrofon, konum, kişiler, SMS veya genel depolama izni <strong>istenmez</strong>.</p>
+
+<h2>7. Çocuklar</h2>
+<p>Uygulama 13 yaş altındaki kullanıcılara yönelik değildir ve bilerek onlardan veri toplamaz.</p>
+
+<h2>8. Haklarınız (KVKK m.11)</h2>
+<ul>
+<li><strong>Erişim / taşınabilirlik:</strong> Tüm veriler cihazınızda; PDF, CSV, JSON veya HTML olarak dışa aktarabilirsiniz.</li>
+<li><strong>Silme:</strong> Ayarlar → Geçmişi temizle / Tüm verileri sil. Uygulamayı kaldırmak da tüm yerel veriyi siler.</li>
+<li><strong>Satın alma:</strong> Mağaza üzerinden yönetilir; iade talepleri Apple/Google politikalarına tabidir.</li>
+</ul>
+<p>Verilerinizi tuttuğumuz bir sunucu olmadığı için silme talebi için bize başvurmanız gerekmez — silme işlemi tamamen sizin elinizdedir.</p>
+
+<h2>9. Adil kullanım</h2>
+<p>Bu uygulama <strong>kendi dijital ayak izinizi</strong> denetlemek veya <strong>yetkili olduğunuz marka adlarının</strong> kullanılabilirliğini kontrol etmek için tasarlanmıştır. Üçüncü kişileri hedef alan, taciz, tehdit, takip veya ayrımcılık amacı taşıyan kullanımlar yasaktır ve kullanım koşullarını ihlal eder.</p>
+<p>Uygulama yalnızca herkese açık sayfaları sorgular; kimlik doğrulama, captcha veya hız sınırı atlatma girişiminde bulunmaz.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politika değişirse uygulama içinde güncellenir ve "son güncelleme" tarihi yenilenir. Önemli değişikliklerde onay ekranı tekrar gösterilir.</p>
+
+<h2>11. İletişim</h2>
+<p>Gizlilikle ilgili her türlü soru ve talep için: <a href="mailto:zerotrace.destek@gmail.com">zerotrace.destek@gmail.com</a></p>
+<p class="muted">Bu metin bilgilendirme amaçlıdır ve hukuki danışmanlık teşkil etmez.</p>
+
+<div class="card">
+<h2 style="margin-top:0">Özet tablo</h2>
+<table>
+<tr><th>Soru</th><th>Yanıt</th></tr>
+<tr><td>Sunucunuz var mı?</td><td>Hayır</td></tr>
+<tr><td>Hesap gerekiyor mu?</td><td>Hayır</td></tr>
+<tr><td>Veri satıyor musunuz?</td><td>Hayır</td></tr>
+<tr><td>Reklam var mı?</td><td>Hayır</td></tr>
+<tr><td>Analitik var mı?</td><td>Hayır</td></tr>
+<tr><td>İnternet gerekli mi?</td><td>Tarama için evet</td></tr>
+<tr><td>Verilerim nerede?</td><td>Yalnızca cihazınızda</td></tr>
+</table>
+</div>
+</article>
+</div>
+</main>
+<footer>
+<div class="wrap">
+<span class="spacer">© 2026 Fırat Akkemik</span>
+<a href="../dolandiricisavar/">DolandırıcıSavar</a>
+<a href="../dungeonruckus/">Dungeon Ruckus</a>
+<a href="../zerotrace/">ZeroTrace</a>
+<a href="gizlilik.html">Gizlilik politikası</a>
+</div>
+</footer>
+</body>
+</html>
