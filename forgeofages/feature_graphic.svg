@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+<defs>
+<linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2340"/><stop offset="0.55" stop-color="#4A2C20"/><stop offset="1" stop-color="#8A4A22"/></linearGradient>
+<linearGradient id="glowG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC65C" stop-opacity="0.85"/><stop offset="1" stop-color="#FF8A2A" stop-opacity="0"/></linearGradient>
+<linearGradient id="steelG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6EDF2"/><stop offset="0.5" stop-color="#9AA6AE"/><stop offset="1" stop-color="#4A5359"/></linearGradient>
+</defs>
+<rect width="1024" height="500" fill="url(#skyG)"/>
+<circle cx="820" cy="92" r="46" fill="#F4E9D2"/>
+<circle cx="806" cy="84" r="40" fill="#2A3358"/>
+<!-- stars -->
+<g fill="#FFE9B8">
+<circle cx="90" cy="60" r="2.5"/><circle cx="210" cy="110" r="2"/><circle cx="330" cy="52" r="2.4"/><circle cx="470" cy="96" r="2"/><circle cx="600" cy="58" r="2.6"/><circle cx="700" cy="130" r="2"/><circle cx="920" cy="170" r="2.4"/><circle cx="150" cy="170" r="1.8"/><circle cx="540" cy="150" r="1.8"/>
+</g>
+<!-- nine-era skyline silhouettes, stone to galactic -->
+<g fill="#14100C">
+<path d="M0 430 L0 380 L38 380 L38 348 L74 348 L74 430 Z"/>
+<path d="M74 430 L74 360 L112 360 L112 330 L150 330 L150 430 Z"/>
+<path d="M150 430 L150 368 L188 368 L188 338 L226 338 L226 430 Z"/>
+<path d="M226 430 L226 356 L264 356 L264 318 L302 318 L302 430 Z"/>
+<path d="M302 430 L302 372 L340 372 L340 342 L378 342 L378 430 Z"/>
+<path d="M640 430 L640 372 L678 372 L678 340 L716 340 L716 430 Z"/>
+<path d="M716 430 L716 364 L754 364 L754 330 L792 330 L792 430 Z"/>
+<path d="M792 430 L792 352 L830 352 L830 316 L868 316 L868 430 Z"/>
+<path d="M868 430 L868 338 L906 338 L906 296 L944 296 L944 430 Z"/>
+<path d="M944 430 L944 320 L982 320 L982 424 L1024 424 L1024 430 Z"/>
+</g>
+<!-- crater-moon spires right -->
+<g fill="#1E2A4A">
+<path d="M880 430 L894 250 L908 430 Z"/>
+<path d="M960 430 L978 210 L996 430 Z"/>
+</g>
+<circle cx="978" cy="206" r="7" fill="#7FE7FF"/>
+<!-- forge glow -->
+<ellipse cx="512" cy="430" rx="330" ry="120" fill="url(#glowG)"/>
+<!-- anvil -->
+<g stroke="#14100C" stroke-width="7" stroke-linejoin="round">
+<path d="M392 330 L632 330 L600 376 L424 376 Z" fill="url(#steelG)"/>
+<rect x="478" y="376" width="68" height="34" fill="#4A5359"/>
+<path d="M436 410 L588 410 L612 448 L412 448 Z" fill="url(#steelG)"/>
+</g>
+<rect x="404" y="306" width="216" height="18" rx="7" fill="#F2B705" stroke="#14100C" stroke-width="6"/>
+<!-- hammer raised -->
+<g stroke="#14100C" stroke-width="7" stroke-linecap="round">
+<line x1="560" y1="300" x2="640" y2="196" stroke="#6E4A26"/>
+<rect x="600" y="150" width="92" height="44" rx="10" fill="url(#steelG)" transform="rotate(-38 646 172)"/>
+</g>
+<!-- sparks -->
+<g fill="#FFC65C">
+<circle cx="470" cy="250" r="5"/><circle cx="512" cy="216" r="4"/><circle cx="556" cy="258" r="5"/><circle cx="492" cy="282" r="3.4"/><circle cx="538" cy="238" r="3.4"/>
+<path d="M512 196 l5 14 l14 2 l-12 8 l3 14 l-10 -8 l-10 8 l3 -14 l-12 -8 l14 -2 Z" fill="#FFE9B8"/>
+</g>
+<!-- ground -->
+<rect y="448" width="1024" height="52" fill="#14100C"/>
+<rect y="448" width="1024" height="5" fill="#F2B705" opacity="0.55"/>
+</svg>
