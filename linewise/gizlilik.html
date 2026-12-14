@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linewise Gizlilik Politikası</title>
+<meta name="description" content="Linewise Gizlilik Politikası ve KVKK Aydınlatma Metni">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body class="theme-linewise">
+<header class="hero">
+<div class="wrap">
+<div class="topbar">
+<a class="brand" href="../">Fırat Akkemik</a>
+<a class="link" href="../dolandiricisavar/">DolandırıcıSavar</a>
+<a class="link" href="../dungeonruckus/">Dungeon Ruckus</a>
+<a class="link" href="../zerotrace/">ZeroTrace</a>
+<a class="link" href="../hackersimulator/">Hacker Simulator</a>
+<a class="link" href="../linewise/">Linewise</a>
+<a class="lang" href="privacy.html">English</a>
+</div>
+<h1>Linewise Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+</div>
+</header>
+<main>
+<div class="wrap narrow">
+<article class="prose card">
+<p><strong>Son güncelleme:</strong> 14 Aralık 2026 · <strong>Sürüm:</strong> 0.74.0</p>
+
+<h2>1. Veri sorumlusu</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") kapsamında veri sorumlusu:</p>
+<ul>
+<li><strong>Ad soyad:</strong> Fırat Akkemik</li>
+<li><strong>E-posta:</strong> linewise.destek@gmail.com</li>
+</ul>
+
+<h2>2. Özet</h2>
+<p>Linewise, masaüstü ve mobil için bir piyasa analizi uygulamasıdır (grafik, gösterge, alarm, günlük). Gizlilik tasarımı gereği:</p>
+<ul>
+<li><strong>Sunucumuz yoktur.</strong> Ayar, düzen, izleme listesi, alarm, çizim ve işlem günlüğünüz bize gönderilmez.</li>
+<li>Kullanıcı hesabı, reklam, analitik veya takip kodu <strong>yoktur</strong>.</li>
+<li>Borsa API anahtarı, aracı kurum bilgisi veya cüzdan/özel anahtar bilgisi <strong>istenmez</strong>.</li>
+<li>Uygulama <strong>emir gönderemez</strong>; yalnızca okur ve hesap yapar.</li>
+<li>Verileriniz yalnızca cihazınızda saklanır; uygulamayı kaldırmak her şeyi siler.</li>
+</ul>
+
+<h2>3. Cihazda saklanan veriler</h2>
+<table>
+<tr><th>Veri</th><th>Konum</th><th>Silme yolu</th></tr>
+<tr><td>Ayarlar, düzenler, izleme listeleri</td><td>Masaüstü: uygulama veri klasörü (<code>terminal.json</code>); mobil: uygulama yerel depolaması</td><td>Uygulamayı kaldırma veya veri dosyasını silme</td></tr>
+<tr><td>Fiyat/gösterge alarmları ve geçmişi</td><td>Yukarıdaki yerel kayıt</td><td>Alarmı silme; uygulamayı kaldırma</td></tr>
+<tr><td>Çizimler ve sembol notları</td><td>Yukarıdaki yerel kayıt</td><td>Çizimi silme; uygulamayı kaldırma</td></tr>
+<tr><td>İşlem günlüğü ve risk planları</td><td>Yukarıdaki yerel kayıt</td><td>Kaydı silme; dışa aktarılan dosyayı silme</td></tr>
+</table>
+<p>Bu verileri dosya olarak dışa aktarabilirsiniz (masaüstü JSON, günlük CSV). Yedekleme açıksa işletim sisteminiz uygulama verisini kendi bulut yedeğinize dâhil edebilir; bu tamamen sizin cihaz ayarınıza bağlıdır ve bize ulaşmaz.</p>
+
+<h2>4. Hangi dış istekler yapılır</h2>
+<p>Bir veri kaynağını kullandığınızda cihazınız <strong>doğrudan o sağlayıcıya</strong> bağlanır; araya giren bir sunucumuz yoktur. Gönderilen, istediğiniz <strong>sembol ve zaman dilimidir</strong> (ör. BTCUSDT, 1 saatlik mumlar). Sağlayıcılar kendi gizlilik politikalarına tabidir ve IP adresinizi kendi günlüklerinde görebilir — tıpkı o veriyi tarayıcınızda açtığınızda olduğu gibi.</p>
+<ul>
+<li>Kripto verisi için herkese açık borsa uçları (anahtar gerektirmez).</li>
+<li>Hisse, forex ve emtia için seçtiğiniz piyasa veri uçları. Bu uçlar resmi bir API olmayabilir; gecikmeli veya eksik veri dönebilir.</li>
+<li>Yazı tipleri uygulama ile birlikte gelir; Google Fonts gibi üçüncü taraf bir font servisi kullanılmaz.</li>
+</ul>
+<p>Ticari sürümde lisansı doğrulanmamış kaynaklar kapalıdır; yalnızca lisansı doğrulanmış sağlayıcılar etkinleşir.</p>
+
+<h2>5. Toplamadığımız veriler</h2>
+<ul>
+<li>Ad, e-posta, telefon numarası, adres (hesap yok)</li>
+<li>Finansal hesap verisi, bakiye veya pozisyon bilgisi (hesap bağlanmaz)</li>
+<li>Cihaz kimliği, reklam kimliği, kesin konum</li>
+<li>Kullanım analitiği, çökme raporu, olay takibi, telemetri</li>
+<li>Kişi listesi, mesajlar, rehber</li>
+</ul>
+<p>Sunucuda saklanan veri olmadığı için silinecek merkezi bir kayıt da yoktur; yerel veriyi silmek her şeyi siler.</p>
+
+<h2>6. İzinler</h2>
+<table>
+<tr><th>Platform</th><th>İzin</th><th>Neden</th></tr>
+<tr><td>Masaüstü / Android / iOS</td><td>İnternet</td><td>Seçtiğiniz veri sağlayıcıya doğrudan bağlanma</td></tr>
+<tr><td>Masaüstü / Android / iOS</td><td>Bildirim (isteğe bağlı)</td><td>Fiyat alarmı tetiklendiğinde yerel bildirim gösterme</td></tr>
+</table>
+<p>Kamera, mikrofon, konum, kişiler, SMS veya genel depolama izni <strong>istenmez</strong>. Bildirim izni reddedilebilir; alarmlar yine de uygulama içinde gösterilir.</p>
+
+<h2>7. Çocuklar</h2>
+<p>Uygulama küçük çocuklara yönelik değildir ve bilerek onlardan veri toplamaz.</p>
+
+<h2>8. Haklarınız (KVKK m.11)</h2>
+<ul>
+<li><strong>Erişim / taşınabilirlik:</strong> Tüm verileriniz cihazınızda; JSON/CSV olarak dışa aktarabilirsiniz.</li>
+<li><strong>Silme:</strong> Uygulamayı kaldırmanız veya yerel veri dosyasını silmeniz yeterlidir.</li>
+<li><strong>Bilgi alma:</strong> Sorularınız için bize yazabilirsiniz.</li>
+</ul>
+<p>Verilerinizi tuttuğumuz bir sunucu olmadığı için silme işlemi tamamen sizin elinizdedir; bize başvurmanız gerekmez.</p>
+
+<h2>9. Sorumluluk reddi</h2>
+<p>Linewise bir analiz aracıdır; yatırım tavsiyesi, öneri veya aracılık hizmeti sunmaz ve emir çalıştırmaz. Piyasa verisi gecikmeli, eksik veya hatalı olabilir. Ayrıntılar için <a href="sartlar.html">kullanım şartları ve sorumluluk reddine</a> bakın.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politika değişirse bu sayfa güncellenir ve "son güncelleme" tarihi yenilenir. Önemli değişiklikler sürüm notlarında duyurulur.</p>
+
+<h2>11. İletişim</h2>
+<p>Gizlilikle ilgili her türlü soru ve talep için: <a href="mailto:linewise.destek@gmail.com">linewise.destek@gmail.com</a></p>
+<p class="muted">Bu metin bilgilendirme amaçlıdır ve hukuki danışmanlık teşkil etmez.</p>
+
+<div class="card">
+<h2 style="margin-top:0">Özet tablo</h2>
+<table>
+<tr><th>Soru</th><th>Yanıt</th></tr>
+<tr><td>Sunucunuz var mı?</td><td>Hayır</td></tr>
+<tr><td>Hesap gerekiyor mu?</td><td>Hayır</td></tr>
+<tr><td>API anahtarı istiyor musunuz?</td><td>Hayır</td></tr>
+<tr><td>Veri satıyor musunuz?</td><td>Hayır</td></tr>
+<tr><td>Reklam var mı?</td><td>Hayır</td></tr>
+<tr><td>Analitik / telemetri var mı?</td><td>Hayır</td></tr>
+<tr><td>Verilerim nerede?</td><td>Yalnızca cihazınızda</td></tr>
+</table>
+</div>
+</article>
+</div>
+</main>
+<footer>
+<div class="wrap">
+<span class="spacer">© 2026 Fırat Akkemik</span>
+<a href="../dolandiricisavar/">DolandırıcıSavar</a>
+<a href="../dungeonruckus/">Dungeon Ruckus</a>
+<a href="../zerotrace/">ZeroTrace</a>
+<a href="../hackersimulator/">Hacker Simulator</a>
+<a href="../linewise/">Linewise</a>
+<a href="gizlilik.html">Gizlilik politikası</a>
+<a href="sartlar.html">Kullanım şartları</a>
+</div>
+</footer>
+</body>
+</html>

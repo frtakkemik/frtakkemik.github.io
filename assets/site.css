@@ -310,3 +310,21 @@ p.last { margin: 0; }
   .showcase .sc-body { order: 1; padding: 22px; }
   .sc-media img.app-icon { width: 116px; height: 116px; border-radius: 28px; }
 }
+
+/* Linewise: altın vurgu (marka rengi #f0b03f). */
+.theme-linewise {
+  --accent: #8f6410;
+  --accent-soft: #f7ead0;
+  --on-accent: #ffffff;
+  --grad-a: #0b1620;
+  --grad-b: #1e2c3a;
+}
+@media (prefers-color-scheme: dark) {
+  .theme-linewise {
+    --accent: #f0b03f;
+    --accent-soft: #35301a;
+    --on-accent: #0b1620;
+    --grad-a: #070d13;
+    --grad-b: #14202c;
+  }
+}
